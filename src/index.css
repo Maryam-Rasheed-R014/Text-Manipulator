@@ -1,0 +1,48 @@
+.text {
+  border: 3px solid rgb(107, 178, 202);
+  box-shadow: none !important;
+}
+.navbar {
+  position: sticky;
+  top: 0%;
+  width: 100%;
+
+
+}
+
+.alert {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  text-align: center;
+  min-width: 150px;
+  min-height: 150px;
+background-color: rgb(107, 178, 202) !important;
+  color: white;
+  font-size: 20px;
+  z-index: 4;
+
+}
+/* Base: Always black in light mode */
+ .accordion-button::after {
+  color: black !important;
+}
+
+.accordion{
+  border: 3px solid rgb(107, 178, 202)
+}
+
+/* Dark mode: Always white */
+.accordion-button.dark::after {
+color: white !important
+} 
+
+
+.accordion-button:focus {
+  box-shadow: none !important;
+  background-color: rgb(107, 178, 202) !important;
+
+}
